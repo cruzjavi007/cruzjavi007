@@ -191,7 +191,7 @@ I'm actively looking to bring that mix of data science and financial domain know
 It's not just a change of postcode I'm after. 📍  
 I'm looking for a team that takes AI seriously enough to argue about it: **strong engineering practices**, **research-driven thinking**, and people who care as much about *why* a model works as *whether* it does.  
 
-If that sounds like your team, or you just fancy a chat about XAI possibilities, Financial Crime or conversational robots, my inbox is open. 📬  
+If that sounds like your team, or you just fancy a chat about the optimal caffeine-to-code ratio, the joy of finding the missing comma in a 300-line SQL query or preparing to welcome our new robot overlords, my inbox is open. 📬  
 
 ---
 
