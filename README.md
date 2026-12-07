@@ -10,7 +10,7 @@
 
 ---
 
-## `> whoami`
+### `> whoami`
 
 ```python
 #!/usr/bin/python
@@ -47,7 +47,7 @@ Lately that's meant network analytics to catch patterns no single transaction gi
 
 ---
 
-## `> interests`
+### `> interests`
 
 ```text
 
@@ -89,7 +89,7 @@ That link between the model and the message, between the maths and the money, is
 
 ---
 
-## `> experience`
+### `> experience`
 
 Instead of a timeline, think of it as a set of problems I've had the opportunity to work on:  
 
@@ -140,7 +140,7 @@ experience = {
 
 ---
 
-## `> toolbox`
+### `> toolbox`
 
 <p align="center">
   <img src="https://go-skill-icons.vercel.app/api/icons?i=anaconda,aws,azure,chatgpt,cpp,databricks,dataspell,docker,eclipse,fastapi,gcp,git,github,gitkraken,gitlab,googlecolab,huggingface,java,jenkins,jira,jupyter,kaggle,kubernetes,latex,linux,matplotlib,microsoftcopilot,mongodb,mysql,numpy,overleaf,pandas,postgresql,powerautomate,prettier,pycharm,pyspark,python,pytorch,r,regex,s3,seaborn,sklearn,sublime,tableau,tensorflow,terminal,vscode,windows&perline=10" alt="Technology stack"/>
@@ -148,7 +148,7 @@ experience = {
 
 ---
 
-## `> research`
+### `> research`
 
 I've always had a soft spot for the research side of AI: experimenting, comparing approaches, and trying to understand what makes an intelligent system work. These are my official academic publications:  
 
@@ -162,7 +162,7 @@ CEUR Workshop Proceedings
 
 ---
 
-## `> education & credentials`
+### `> education & credentials`
 
 ### _Academic Background_
 
@@ -182,7 +182,7 @@ CEUR Workshop Proceedings
 
 ---
 
-## `> what's next`
+### `> what's next`
 
 I'm actively looking to bring that mix of data science and financial domain knowledge to the UK.  
 **Financial Crime** is where I want to go deeper — **AML/CFT**, **Transaction Monitoring (TM)** and **Customer Risk Profiling (CRP)** sit exactly where a good model and good judgement matter equally. ⚖️  
