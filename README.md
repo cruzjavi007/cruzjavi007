@@ -1,7 +1,7 @@
 ### 👋🏼 Hi, I'm Javier Cruz del Valle
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/javier-cruz-del-valle)
-[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)](https://github.com/cruzjavi007) 
+[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)](https://github.com/cruzjavi007?tab=repositories) 
 [![Email](https://img.shields.io/badge/Email-grey?logo=gmail)](mailto:cruzjavi007@gmail.com)
 
 ---
