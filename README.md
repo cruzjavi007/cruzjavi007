@@ -23,7 +23,7 @@ class Me:
     def __init__(self):
         self.nickname = "Javi"
         self.philosophy = ["Professional Data Wrangler", "Model Whisperer", "Big Data Hoarder"]
-        self.background = ["Spreadsheet Survivor", "Published Once, Never Recovered", "Engineer at Heart"]
+        self.background = ["Spreadsheet Survivor", "Published Once, Unrecovered", "Engineer at Heart"]
         self.current_chapter = "Turning spreadsheets into models, and models into decisions"
         self.next_challenge = "Hunting Financial Crime projects in the UK"
 
@@ -59,26 +59,32 @@ Lately that's meant network analytics to catch patterns no single transaction gi
 ├── 📁 Techie
 │   ├── 📁 Data Science
 │   │   ├── 📁 Applied Artificial Intelligence
-│   │   │   ├── 📄 Machine Learning
-│   │   │   └── 📄 Deep Learning
+│   │   │   ├── 📁 Machine Learning
+│   │   │   │   ├── 📄 Ensemble Methods
+│   │   │   │   ├── 📄 Anomaly Detection
+│   │   │   │   └── 📄 Time Series Forecasting
+│   │   │   └── 📁 Deep Learning
+│   │   │   │   ├── 📄 Explainable AI
+│   │   │   │   ├── 📄 Computer Vision
+│   │   │   │   └── 📄 Graph Neural Networks
 │   │   └── 📁 Generative AI
-│   │       ├── 📄 Agents
-│   │       └── 📄 Retrieval-Augmented Generation
+│   │       ├── 📄 AI Agents
+│   │       └── 📄 Prompt Engineering
 │   ├── 📁 Data Engineering
 │   │   ├── 📄 Big Data
 │   │   ├── 📄 Data Governance
 │   │   └── 📄 Data Architecture
 │   └── 📁 Analytics & Storytelling
 │       ├── 📄 Data Visualisation
-│       └── 📄 Predictive Modelling
+│       └── 📄 KPI's Metric Definition
 └── 📁 Biz
     ├── 📁 Finance & Management Control
-    │   ├── 📄 Financial Reporting
-    │   ├── 📄 Cost Optimisation & Efficiency
     │   ├── 📄 Process Automation
-    │   └── 📄 Profitability Analysis
+    │   ├── 📄 Financial Reporting
+    │   ├── 📄 Profitability Analysis
+    │   └── 📄 Cost Optimisation & Efficiency
     └── 📁 Financial Crime & Risk
-        ├── 📄 Anti-Money Laundering / Counter-Terrorist Financing
+        ├── 📄 Anti-Money Laundering
         ├── 📄 Transaction Monitoring
         └── 📄 Customer Risk Profiling
 
