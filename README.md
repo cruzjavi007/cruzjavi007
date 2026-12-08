@@ -23,7 +23,7 @@ class Me:
     def __init__(self):
         self.nickname = "Javi"
         self.philosophy = ["Professional Data Wrangler", "Model Whisperer", "Big Data Hoarder"]
-        self.background = ["Spreadsheet Survivor", "Published Once, Unrecovered", "Engineer at Heart"]
+        self.background = ["Spreadsheet Survivor", "Published Once, Unrecovered", "Born Engineer"]
         self.current_chapter = "Turning spreadsheets into models, and models into decisions"
         self.next_challenge = "Hunting Financial Crime projects in the UK"
 
