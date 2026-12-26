@@ -1,6 +1,6 @@
 ### 👋🏼 Hi, I'm Javier Cruz del Valle
 
-[![Email](https://img.shields.io/badge/Email-grey?logo=gmail)](mailto:cruzjavi007@gmail.com)
+[![Email](https://custom-icon-badges.demolab.com/badge/Email-EA4335?logo=gmail&logoColor=fff)](mailto:cruzjavi007@gmail.com)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/javier-cruz-del-valle)
 <!-- [![Kaggle](https://img.shields.io/badge/Kaggle-white?logo=kaggle)](https://www.kaggle.com/javiercruz) -->
 
